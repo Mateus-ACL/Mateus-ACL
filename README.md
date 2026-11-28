@@ -1,17 +1,12 @@
-###
-
-<h1 align="center">Olá 👋</h1>
-
-###
-
 <h3 align="left">👩‍💻  Sobre mim</h3>
 <p align="left">Sou desenvolvedor ainda em formação. Fique a vontade para analisar os repositórios e contribuir.</p>
 
-<p align="left"><strong> 📝 Extras </strong><br> • Bacharelando ciência da Computação: 2º semestre<br> • No tempo livre trabalho em projetos pessoais</p>
+<h3 align="left"> 📝 Extras </h3>
+<p align="left">• Bacharelando ciência da Computação: 2º semestre<br> • No tempo livre trabalho em projetos pessoais</p>
 
 ###
 
-<h3 align="left">🔥   My Stats :</h3>
+<h3 align="left">📊 Estatísticas</h3>
 
 <p align="center">
   <img width="49%"
